@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 Valentine for Zenadeyy</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(145deg, #ffb6c1 0%, #ffc0cb 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Falling hearts animation */
+        .heart-float {
+            position: fixed;
+            top: -10vh;
+            font-size: 24px;
+            animation: floatDown 8s linear infinite;
+            z-index: 0;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        @keyframes floatDown {
+            0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 240, 245, 0.9);
+            backdrop-filter: blur(10px);
+            border-radius: 50px 50px 40px 40px;
+            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.3);
+            padding: 30px 25px;
+            border: 3px solid white;
+            position: relative;
+            z-index: 10;
+            transition: all 0.4s ease;
+        }
+
+        /* Sesi 1 - Question */
+        .sesi1 {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            transition: 0.3s;
+        }
+
+        .sesi1 h1 {
+            font-size: 2.5rem;
+            color: #d43f66;
+            text-shadow: 3px 3px 0 #ffe9f0;
+            letter-spacing: 2px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .gif-cats {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            align-items: flex-end;
+        }
+
+        .gif-cats video {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+            border-radius: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .gif-cats video:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 20px;
+            position: relative;
+        }
+
+        .btn {
+            padding: 14px 45px;
+            font-size: 1.6rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.2s all;
+            box-shadow: 0 8px 0 rgba(0,0,0,0.1);
+            letter-spacing: 3px;
+        }
+
+        .btn-yes {
+            background: #ff4d6d;
+            color: white;
+            border: 3px solid #fff;
+        }
+
+        .btn-yes:hover {
+            background: #ff1e4d;
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(255, 77, 109, 0.4);
+        }
+
+        .btn-no {
+            background: #b3b3b3;
+            color: white;
+            position: relative;
+            border: 3px solid #e0e0e0;
+        }
+
+        /* Sesi 2 - Amplop romantis */
+        .sesi2 {
+            display: none;
+            text-align: center;
+            animation: fadeIn 1s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .envelope {
+            background: #ffe0f0;
+            border: 6px dashed #ff99aa;
+            border-radius: 40px 20px 40px 20px;
+            padding: 35px 25px;
+            margin: 20px 0;
+            box-shadow: 0 0 0 8px #ffe9f0, 0 20px 30px #ffb6c1;
+            position: relative;
+            animation: envelopeFloat 4s ease-in-out infinite;
+        }
+
+        @keyframes envelopeFloat {
+            0%, 100% { transform: translateY(0) rotate(-0.5deg); }
+            50% { transform: translateY(-10px) rotate(0.5deg); }
+        }
+
+        .envelope h2 {
+            font-size: 2.2rem;
+            color: #c7415b;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .envelope p {
+            font-size: 1.3rem;
+            color: #a63c4c;
+            line-height: 1.8;
+            background: rgba(255,255,255,0.7);
+            padding: 15px;
+            border-radius: 50px 20px;
+            font-weight: 600;
+        }
+
+        .peach-goma-row {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 25px 0 15px;
+        }
+
+        .peach-goma-row img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 8px 0 #ff99aa;
+            transition: 0.2s;
+            object-fit: cover;
+        }
+
+        .peach-goma-row img:hover {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        /* Sesi tambahan - Kejutan lucu */
+        .sesi-bonus {
+            margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            background: #ffe4e9;
+            padding: 20px;
+            border-radius: 80px 20px;
+            border: 3px solid white;
+        }
+
+        .sesi-bonus button {
+            background: #ff8cae;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 50px;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+            border: 2px solid white;
+            box-shadow: 0 5px 0 #c06a84;
+        }
+
+        .sesi-bonus button:hover {
+            background: #ff5c8a;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 0 #c06a84;
+        }
+
+        .message-pop {
+            display: none;
+            background: #fff0f5;
+            padding: 15px;
+            border-radius: 30px;
+            color: #ba2d5e;
+            font-size: 1.2rem;
+            margin-top: 15px;
+            border: 3px dotted #ffa5b0;
+        }
+
+        /* Style untuk foto yang muncul */
+        .photo-display {
+            max-width: 100%;
+            max-height: 300px;
+            border-radius: 20px;
+            margin-top: 15px;
+            border: 5px solid white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            animation: popIn 0.5s;
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0); opacity: 0; }
+            80% { transform: scale(1.1); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+            .sesi1 h1 { font-size: 2rem; }
+            .btn { padding: 10px 30px; font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- BGM Auto Play -->
+    <audio id="bgm" autoplay loop>
+        <source src="music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Floating hearts otomatis -->
+    <div id="floating-hearts"></div>
+
+    <div class="container" id="mainContainer">
+        <!-- SESI 1: Pertanyaan Valentine -->
+        <div id="sesi1" class="sesi1">
+            <h1>💘 Zenadeyy Do you wanna be my Valentine? 💘</h1>
+            
+            <div class="gif-cats">
+                <video width="50%" controls muted autoplay loop>
+                    <source src="stiker2.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="button-group">
+                <button id="btnYes" class="btn btn-yes">YES 💖</button>
+                <button id="btnNo" class="btn btn-no">NO 😿</button>
+            </div>
+        </div>
+
+        <!-- SESI 2: Amplop pesan romantis -->
+        <div id="sesi2" class="sesi2">
+            <div class="envelope">
+                <h2>💌 Message from your future husband 💌</h2>
+                <div class="peach-goma-row">
+                    <img src="https://media.tenor.com/jMPtG-Dh_wwAAAAi/peach-cat.gif" alt="Peach love">
+                    <img src="https://media.tenor.com/6_hc9a4oHuwAAAAi/goma-cat.gif" alt="Goma love">
+                </div>
+                <p>
+                    💌Happy Valentine's Day, my Zenadeyy deyy💌 <br>
+                    I just want you to know how grateful I am to have you in my life. You're such a kind and beautiful person, and I truly admire how big your dreams are. The way you keep chasing your goals makes me so proud of you.<br><br>
+                    I know you're preparing for your college entrance exam soon, and I can imagine how nervous and challenging it might feel. But I believe in you so much. I hope you stay focused, keep studying well, and prepare yourself with confidence. You are smarter and stronger than you think.<br><br>
+                    May all your hard work pay off. I pray that you pass your exam and get accepted into the Cavite State University you dream of. You deserve every good thing coming your way.<br><br>
+                    I'll always support you, cheer for you, and stand by your side not just today, but every single day.<br><br>
+                    Happy Valentine's Day, my favorite person Zenadeyyy 🤍<br>
+                    <span style="display: block; margin-top: 20px; font-size: 2rem;">💌~Kevin~💌 ✨</span>
+                </p>
+            </div>
+            
+            <!-- SESI BONUS: Tombol untuk menampilkan foto -->
+            <div class="sesi-bonus">
+                <button id="kejutanBtn1">TAP ME ZENADEYYY😅</button>
+        
+            </div>
+            <div id="messageArea" class="message-pop">
+                <!-- Foto akan muncul di sini -->
+            </div>
+            <p style="margin-top: 30px; color: #b34167; font-size: 1.2rem;">💗 I love you Zenadeyy 💗</p>
+            <video width="50%" controls muted autoplay loop>
+                <source src="stiker1.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <script>
+        // Background floating hearts
+        function createFloatingHearts() {
+            const heartsContainer = document.getElementById('floating-hearts');
+            for (let i = 0; i < 30; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart-float';
+                heart.style.left = Math.random() * 100 + '%';
+                heart.style.animationDelay = Math.random() * 8 + 's';
+                heart.style.fontSize = Math.floor(Math.random() * 20 + 20) + 'px';
+                heart.style.animationDuration = Math.floor(Math.random() * 6 + 6) + 's';
+                heart.innerText = '❤️';
+                if (i % 3 === 0) heart.innerText = '🧡';
+                if (i % 5 === 0) heart.innerText = '💛';
+                if (i % 7 === 0) heart.innerText = '💚';
+                heartsContainer.appendChild(heart);
+            }
+        }
+        createFloatingHearts();
+
+        // Ambil elemen
+        const sesi1 = document.getElementById('sesi1');
+        const sesi2 = document.getElementById('sesi2');
+        const btnYes = document.getElementById('btnYes');
+        const btnNo = document.getElementById('btnNo');
+        const bgm = document.getElementById('bgm');
+
+        // Play BGM
+        function playBGM() {
+            bgm.play().catch(e => {
+                console.log("Autoplay diblokir, menunggu interaksi user");
+                document.body.addEventListener('click', function once() {
+                    bgm.play();
+                    document.body.removeEventListener('click', once);
+                });
+            });
+        }
+        playBGM();
+
+        // Tombol NO menghindar
+        btnNo.addEventListener('mouseover', function(e) {
+            const maxWidth = window.innerWidth - this.offsetWidth - 50;
+            const maxHeight = window.innerHeight - this.offsetHeight - 50;
+            
+            let x = Math.random() * maxWidth;
+            let y = Math.random() * maxHeight;
+            
+            x = Math.max(10, Math.min(x, maxWidth - 100));
+            y = Math.max(10, Math.min(y, maxHeight - 100));
+            
+            this.style.position = 'fixed';
+            this.style.left = x + 'px';
+            this.style.top = y + 'px';
+            this.style.zIndex = '999';
+            this.innerText = 'WAG NGAA NO...';
+        });
+
+        btnNo.addEventListener('click', function() {
+            alert('🥺 Ayaw mo ba? click yess ngaa babyy 💖');
+            this.style.transform = 'scale(0.9)';
+            setTimeout(() => { this.style.transform = 'scale(1)'; }, 200);
+        });
+
+        // SESI YES: pindah ke amplop
+        btnYes.addEventListener('click', function() {
+            sesi1.style.display = 'none';
+            sesi2.style.display = 'block';
+            sesi2.style.animation = 'fadeIn 0.8s';
+            btnNo.style.display = 'none';
+            btnYes.style.display = 'none';
+            
+            // Tambah floating hearts
+            for (let i = 0; i < 10; i++) {
+                setTimeout(() => {
+                    const newHeart = document.createElement('div');
+                    newHeart.className = 'heart-float';
+                    newHeart.style.left = Math.random() * 100 + '%';
+                    newHeart.style.animationDelay = '0s';
+                    newHeart.style.fontSize = '30px';
+                    newHeart.innerText = '💖';
+                    document.getElementById('floating-hearts').appendChild(newHeart);
+                }, i * 100);
+            }
+        });
+
+        // ========== BAGIAN FOTO UNTUK SEMVAK1, SEMVAK2, SEMVAK3 ==========
+        const kej1 = document.getElementById('kejutanBtn1');
+        const kej2 = document.getElementById('kejutanBtn2');
+        const kej3 = document.getElementById('kejutanBtn3');
+        const msgArea = document.getElementById('messageArea');
+
+        // Fungsi untuk menampilkan foto
+        function showPhoto(photoSrc, caption) {
+            msgArea.style.display = 'block';
+            msgArea.style.background = '#fff0f5';
+            msgArea.innerHTML = `
+                <img src="pht.jpeg" alt="cuteee" class="photo-display">
+                <img src="semvak.jpeg" alt="cuteee" class="photo-display">
+                 <img src="pht2.jpeg" alt="cuteee" class="photo-display">
+                <p style="margin-top: 10px; font-weight: bold;">${caption}</p>
+            `;
+            
+            // Foto akan hilang setelah 7 detik (bisa diubah)
+            setTimeout(() => { 
+                msgArea.style.display = 'none'; 
+            }, 15000);
+        }
+
+        // Event listener untuk setiap tombol
+        kej1.addEventListener('click', function() {
+            showPhoto('img src="pht2.jpeg"', '📸');
+        
+        });
+
+        // Handle window resize untuk tombol NO
+        window.addEventListener('resize', function() {
+            if (btnNo.style.display !== 'none') {
+                btnNo.style.position = 'relative';
+                btnNo.style.left = 'auto';
+                btnNo.style.top = 'auto';
+            }
+        });
+
+        // Efek klik amplop
+        const envelopeDiv = document.querySelector('.envelope');
+        if (envelopeDiv) {
+            envelopeDiv.addEventListener('click', function() {
+                this.style.transform = 'scale(1.02)';
+                setTimeout(() => { this.style.transform = 'scale(1)'; }, 200);
+            });
+        }
+
+        console.log("💖 Happy Valentine!🐱");
+    </script>
+</body>
+</html>
